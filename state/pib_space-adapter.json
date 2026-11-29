@@ -6752,6 +6752,26 @@
       "PIB-2343325": {
         "classification": "other",
         "department": "Ministry of Micro,Small & Medium Enterprises"
+      },
+      "PIB-2343358": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2343378": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2343383": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2343387": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2343402": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
       }
     }
   },
