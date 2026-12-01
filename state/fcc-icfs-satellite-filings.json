@@ -4,6 +4,25 @@
   "items": [
     {
       "category": "Modification",
+      "description": "Astranis Projects USA LLC; Call sign/Auth ID: S00833",
+      "first_seen_at": "2026-12-01T02:24:06.549070+00:00",
+      "guid": "SAT-MOD-20261127-00466",
+      "metadata": {
+        "applicant": "Astranis Projects USA LLC",
+        "call_sign": "S00833",
+        "file_number": "SAT-MOD-20261127-00466",
+        "filing_type": "MOD",
+        "record_id": "4091a6f193389750667af79f68373cce",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-11-30T14:54:49+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-MOD-20261127-00466 \u2014 Astranis Projects USA LLC \u2014 Modification",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-MOD-20261127-00466"
+    },
+    {
+      "category": "Modification",
       "description": "SES Americom, Inc.; Call sign/Auth ID: S2964",
       "first_seen_at": "2026-11-26T08:30:53.087336+00:00",
       "guid": "SAT-MOD-20261117-00453",
