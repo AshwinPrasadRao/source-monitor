@@ -7,7 +7,7 @@
       "item_count": 24,
       "last_new_item_time": "2026-10-31T12:40:36.197867+00:00",
       "last_partial_check": null,
-      "last_successful_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_successful_check": "2026-12-02T02:52:03.924023+00:00",
       "official_upstream_urls": [
         "https://www.inspace.gov.in/inspace",
         "https://www.inspace.gov.in/api/now/sp/page?id=inspace_index"
@@ -24,7 +24,7 @@
       "item_count": 10,
       "last_new_item_time": "2026-11-13T06:51:45.344906+00:00",
       "last_partial_check": null,
-      "last_successful_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_successful_check": "2026-12-02T02:52:03.924023+00:00",
       "official_upstream_urls": [
         "https://www.inspace.gov.in/inspace",
         "https://www.inspace.gov.in/api/now/sp/page?id=inspace_index"
@@ -41,7 +41,7 @@
       "item_count": 3,
       "last_new_item_time": "2026-11-24T22:31:13.861776+00:00",
       "last_partial_check": null,
-      "last_successful_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_successful_check": "2026-12-02T02:52:03.924023+00:00",
       "official_upstream_urls": [
         "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1&reg=1"
       ],
@@ -51,7 +51,7 @@
       "warnings": []
     },
     {
-      "error": "GET https://etenders.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page: ConnectError: [Errno 104] Connection reset by peer",
+      "error": "GET https://etenders.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page: ConnectTimeout: timed out",
       "feed_id": "nsil-news",
       "feed_title": "NSIL News",
       "item_count": 33,
@@ -70,7 +70,7 @@
       "warnings": []
     },
     {
-      "error": "GET https://etenders.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page: ConnectError: [Errno 104] Connection reset by peer",
+      "error": "GET https://etenders.gov.in/eprocure/app?page=FrontEndTendersByOrganisation&service=page: ConnectTimeout: timed out",
       "feed_id": "nsil-procurement",
       "feed_title": "NSIL Procurement",
       "item_count": 31,
@@ -95,7 +95,7 @@
       "item_count": 4,
       "last_new_item_time": "2026-09-06T20:28:07.442990+00:00",
       "last_partial_check": null,
-      "last_successful_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_successful_check": "2026-12-02T02:52:03.924023+00:00",
       "official_upstream_urls": [
         "https://www.isro.gov.in/Press.html"
       ],
@@ -146,7 +146,7 @@
       "feed_title": "DRDO \u2014 Space Technology and Foresight",
       "item_count": 6,
       "last_new_item_time": "2026-12-01T02:23:54.239286+00:00",
-      "last_partial_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_partial_check": "2026-12-02T02:52:03.924023+00:00",
       "last_successful_check": "2026-10-20T17:15:28.862690+00:00",
       "official_upstream_urls": [
         "https://drdo.gov.in/drdo/documents/press-release",
@@ -163,7 +163,7 @@
       ]
     },
     {
-      "error": null,
+      "error": "retryable status 500",
       "feed_id": "parliament-space-committee",
       "feed_title": "Parliament Standing Committee \u2014 Department of Space",
       "item_count": 6,
@@ -178,17 +178,17 @@
       ],
       "retrieval_mode": "api",
       "rss_url": "https://ashwinprasadrao.github.io/source-monitor/feeds/parliament-space-committee.xml",
-      "status": "ok",
+      "status": "failed",
       "warnings": []
     },
     {
       "error": null,
       "feed_id": "fcc-icfs-satellite-filings",
       "feed_title": "FCC ICFS \u2014 Satellite Space Station Filings",
-      "item_count": 141,
-      "last_new_item_time": "2026-12-01T02:24:06.549070+00:00",
+      "item_count": 142,
+      "last_new_item_time": "2026-12-02T02:52:02.245132+00:00",
       "last_partial_check": null,
-      "last_successful_check": "2026-12-01T02:24:08.072174+00:00",
+      "last_successful_check": "2026-12-02T02:52:03.924023+00:00",
       "official_upstream_urls": [
         "https://fccprod.servicenowservices.com/icfs"
       ],
@@ -198,6 +198,6 @@
       "warnings": []
     }
   ],
-  "generated_at": "2026-12-01T02:24:08.072174+00:00",
+  "generated_at": "2026-12-02T02:52:03.924023+00:00",
   "project": "The Orrery Source Monitor"
 }

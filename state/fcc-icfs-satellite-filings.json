@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Petition for Declaratory Ruling",
+      "description": "Inmarsat Group Holdings Limited; Call sign/Auth ID: S03247",
+      "first_seen_at": "2026-12-02T02:52:02.245132+00:00",
+      "guid": "SAT-PDR-20260922-00373",
+      "metadata": {
+        "applicant": "Inmarsat Group Holdings Limited",
+        "call_sign": "S03247",
+        "file_number": "SAT-PDR-20260922-00373",
+        "filing_type": "PDR",
+        "record_id": "25521ba0cfef471099ddf9f42f851cd4",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-01T16:51:37+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-PDR-20260922-00373 \u2014 Inmarsat Group Holdings Limited \u2014 Petition for Declaratory Ruling",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-PDR-20260922-00373"
+    },
+    {
       "category": "Modification",
       "description": "Astranis Projects USA LLC; Call sign/Auth ID: S00833",
       "first_seen_at": "2026-12-01T02:24:06.549070+00:00",
