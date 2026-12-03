@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Amendment",
+      "description": "Intelsat License LLC; Call sign/Auth ID: S2750",
+      "first_seen_at": "2026-12-03T07:40:03.403801+00:00",
+      "guid": "SAT-AMD-20261120-00460",
+      "metadata": {
+        "applicant": "Intelsat License LLC",
+        "call_sign": "S2750",
+        "file_number": "SAT-AMD-20261120-00460",
+        "filing_type": "AMD",
+        "record_id": "c241f6a7cf2c5f10772f35941f851c49",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-02T20:31:03+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-AMD-20261120-00460 \u2014 Intelsat License LLC \u2014 Amendment",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-AMD-20261120-00460"
+    },
+    {
       "category": "Petition for Declaratory Ruling",
       "description": "Inmarsat Group Holdings Limited; Call sign/Auth ID: S03247",
       "first_seen_at": "2026-12-02T02:52:02.245132+00:00",

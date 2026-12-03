@@ -5,6 +5,17 @@
     {
       "category": "Announcement",
       "description": null,
+      "first_seen_at": "2026-12-03T07:35:40.451261+00:00",
+      "guid": "inspace-announcement-attachment-1f61b3171034d7109e7cc3e5e32416e9",
+      "metadata": {},
+      "published_at": null,
+      "source_id": "inspace",
+      "title": "Engagement of Resident Expert in the Indian National Space Promotion and Authorisation Centre (IN-SPACe), on a fixed tenure basis",
+      "url": "https://www.inspace.gov.in/inspace/sys_attachment.do?sys_id=1f61b3171034d7109e7cc3e5e32416e9"
+    },
+    {
+      "category": "Announcement",
+      "description": null,
       "first_seen_at": "2026-10-31T12:40:36.197867+00:00",
       "guid": "inspace-announcement-f6928a48684bbd4a14e86f78f77272e4e71d63ff14245667c9369c8bf4106bc4",
       "metadata": {},
@@ -267,6 +278,6 @@
       "url": "https://www.inspace.gov.in/inspace?id=veneto_space_meetings"
     }
   ],
-  "previous_visible_count": 24,
+  "previous_visible_count": 25,
   "schema_version": 1
 }
