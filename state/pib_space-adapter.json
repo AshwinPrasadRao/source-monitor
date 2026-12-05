@@ -7276,6 +7276,26 @@
       "PIB-2345879": {
         "classification": "other",
         "department": "Department of Atomic Energy"
+      },
+      "PIB-2345903": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2345904": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2345918": {
+        "classification": "other",
+        "department": "Ministry of New and Renewable Energy"
+      },
+      "PIB-2345935": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2345949": {
+        "classification": "other",
+        "department": "Ministry of Finance"
       }
     }
   },

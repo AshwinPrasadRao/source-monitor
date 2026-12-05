@@ -4,6 +4,25 @@
   "items": [
     {
       "category": "Launch and Operating Authority",
+      "description": "Astranis Projects USA LLC; Call sign/Auth ID: S03249",
+      "first_seen_at": "2026-12-05T07:59:47.929937+00:00",
+      "guid": "SAT-LOA-20261119-00459",
+      "metadata": {
+        "applicant": "Astranis Projects USA LLC",
+        "call_sign": "S03249",
+        "file_number": "SAT-LOA-20261119-00459",
+        "filing_type": "LOA",
+        "record_id": "9fe12ad7cf2017105b2cf9642f851ce5",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-04T22:34:49+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-LOA-20261119-00459 \u2014 Astranis Projects USA LLC \u2014 Launch and Operating Authority",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261119-00459"
+    },
+    {
+      "category": "Launch and Operating Authority",
       "description": "Eutelsat S.A.; Call sign/Auth ID: S03248",
       "first_seen_at": "2026-12-04T08:03:15.906727+00:00",
       "guid": "SAT-LOA-20261124-00464",
