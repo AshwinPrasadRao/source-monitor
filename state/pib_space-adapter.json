@@ -7372,6 +7372,30 @@
       "PIB-2346121": {
         "classification": "other",
         "department": "Ministry of Finance"
+      },
+      "PIB-2346150": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2346152": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2346153": {
+        "classification": "other",
+        "department": "Lok Sabha Secretariat"
+      },
+      "PIB-2346154": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2346163": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2346167": {
+        "classification": "other",
+        "department": "Ministry of Commerce & Industry"
       }
     }
   },
