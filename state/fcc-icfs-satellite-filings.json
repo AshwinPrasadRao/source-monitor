@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Amendment",
+      "description": "Loft Orbital Solutions Inc.; Call sign/Auth ID: S00892",
+      "first_seen_at": "2026-12-08T02:13:23.870393+00:00",
+      "guid": "SAT-AMD-20261015-00393",
+      "metadata": {
+        "applicant": "Loft Orbital Solutions Inc.",
+        "call_sign": "S00892",
+        "file_number": "SAT-AMD-20261015-00393",
+        "filing_type": "AMD",
+        "record_id": "6d95fc089308d71016e6881d48373ce6",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-07T18:46:10+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-AMD-20261015-00393 \u2014 Loft Orbital Solutions Inc. \u2014 Amendment",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-AMD-20261015-00393"
+    },
+    {
       "category": "Launch and Operating Authority",
       "description": "Astranis Projects USA LLC; Call sign/Auth ID: S03249",
       "first_seen_at": "2026-12-05T07:59:47.929937+00:00",
