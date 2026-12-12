@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Modification",
+      "description": "Reflect Orbital; Call sign/Auth ID: S00711",
+      "first_seen_at": "2026-12-12T09:43:40.782019+00:00",
+      "guid": "SAT-MOD-20261208-00487",
+      "metadata": {
+        "applicant": "Reflect Orbital",
+        "call_sign": "S00711",
+        "file_number": "SAT-MOD-20261208-00487",
+        "filing_type": "MOD",
+        "record_id": "243b3391cf0153105b2cf9642f851c32",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-12T06:17:48+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-MOD-20261208-00487 \u2014 Reflect Orbital \u2014 Modification",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-MOD-20261208-00487"
+    },
+    {
       "category": "Amendment",
       "description": "Loft Orbital Solutions Inc.; Call sign/Auth ID: S00892",
       "first_seen_at": "2026-12-08T02:13:23.870393+00:00",
