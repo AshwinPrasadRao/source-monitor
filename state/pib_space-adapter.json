@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2317714": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2317715": {
-        "classification": "other",
-        "department": "Ministry of Road Transport & Highways"
-      },
-      "PIB-2317718": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2317730": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2317738": {
-        "classification": "other",
-        "department": "Ministry of Health and Family Welfare"
-      },
-      "PIB-2317741": {
-        "classification": "other",
-        "department": "Ministry of Law and Justice"
-      },
-      "PIB-2317754": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2319129": {
-        "classification": "other",
-        "department": "Ministry of Information & Broadcasting"
-      },
-      "PIB-2319171": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2319187": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2319191": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2319204": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2319221": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2319228": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2319229": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2319241": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2319293": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2319302": {
-        "classification": "other",
-        "department": "Ministry of New and Renewable Energy"
-      },
-      "PIB-2319321": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2319335": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
       "PIB-2319337": {
         "classification": "other",
         "department": "Ministry of Law and Justice"
@@ -8000,6 +7920,86 @@
       "PIB-2348934": {
         "classification": "other",
         "department": "Vice President's Secretariat"
+      },
+      "PIB-2349005": {
+        "classification": "other",
+        "department": "Rajya Sabha Secretariat"
+      },
+      "PIB-2349013": {
+        "classification": "other",
+        "department": "Ministry of Micro,Small & Medium Enterprises"
+      },
+      "PIB-2349015": {
+        "classification": "other",
+        "department": "Ministry of Textiles"
+      },
+      "PIB-2349024": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2349042": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2349045": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2349048": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2349050": {
+        "classification": "other",
+        "department": "Ministry of Law and Justice"
+      },
+      "PIB-2349080": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2349107": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2349108": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2349112": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2349116": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2349137": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2349142": {
+        "classification": "other",
+        "department": "Ministry of Textiles"
+      },
+      "PIB-2349169": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2349174": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2349176": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2349177": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2349179": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
       }
     }
   },
