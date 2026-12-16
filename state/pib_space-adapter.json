@@ -1,82 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2320365": {
-        "classification": "other",
-        "department": "Competition Commission of India"
-      },
-      "PIB-2320366": {
-        "classification": "other",
-        "department": "Competition Commission of India"
-      },
-      "PIB-2320367": {
-        "classification": "other",
-        "department": "Competition Commission of India"
-      },
-      "PIB-2320380": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320382": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320385": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320399": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320408": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320415": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320420": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320423": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320424": {
-        "classification": "other",
-        "department": "Ministry of Ports, Shipping and Waterways"
-      },
-      "PIB-2320429": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320435": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320443": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320446": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320739": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2320746": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2320751": {
-        "classification": "other",
-        "department": "Ministry of Information & Broadcasting"
-      },
       "PIB-2320756": {
         "classification": "other",
         "department": "Ministry of Earth Sciences"
@@ -8000,6 +7924,82 @@
       "PIB-2350202": {
         "classification": "other",
         "department": "Ministry of Education"
+      },
+      "PIB-2350502": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2350503": {
+        "classification": "other",
+        "department": "Ministry of Women and Child Development"
+      },
+      "PIB-2350526": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2350528": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2350541": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2350543": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2350556": {
+        "classification": "other",
+        "department": "Ministry of Micro,Small & Medium Enterprises"
+      },
+      "PIB-2350559": {
+        "classification": "other",
+        "department": "NITI Aayog"
+      },
+      "PIB-2350563": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2350573": {
+        "classification": "other",
+        "department": "Ministry of Coal"
+      },
+      "PIB-2350574": {
+        "classification": "other",
+        "department": "Ministry of Jal Shakti"
+      },
+      "PIB-2350578": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350580": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350584": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2350597": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2350602": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2350607": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350614": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350628": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
       }
     }
   },

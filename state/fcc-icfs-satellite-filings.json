@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Assignment",
+      "description": "Theia Holdings A, Inc.",
+      "first_seen_at": "2026-12-16T21:11:36.148564+00:00",
+      "guid": "SAT-ASG-20261116-00449",
+      "metadata": {
+        "applicant": "Theia Holdings A, Inc.",
+        "call_sign": null,
+        "file_number": "SAT-ASG-20261116-00449",
+        "filing_type": "ASG",
+        "record_id": "aa726a96cf649310fff6f2670f851c56",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-16T15:27:31+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-ASG-20261116-00449 \u2014 Theia Holdings A, Inc. \u2014 Assignment",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-ASG-20261116-00449"
+    },
+    {
       "category": "Modification",
       "description": "ES 172 LLC; Call sign/Auth ID: S2610",
       "first_seen_at": "2026-12-16T08:41:35.464598+00:00",
