@@ -3,6 +3,63 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Modification",
+      "description": "ES 172 LLC; Call sign/Auth ID: S2610",
+      "first_seen_at": "2026-12-16T08:41:35.464598+00:00",
+      "guid": "SAT-MOD-20261215-00495",
+      "metadata": {
+        "applicant": "ES 172 LLC",
+        "call_sign": "S2610",
+        "file_number": "SAT-MOD-20261215-00495",
+        "filing_type": "MOD",
+        "record_id": "8870f767cfcd1310cd52f1642f851c71",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-15T22:34:29+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-MOD-20261215-00495 \u2014 ES 172 LLC \u2014 Modification",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-MOD-20261215-00495"
+    },
+    {
+      "category": "Launch and Operating Authority",
+      "description": "Astranis Projects USA LLC; Call sign/Auth ID: S03250",
+      "first_seen_at": "2026-12-16T08:41:35.464598+00:00",
+      "guid": "SAT-LOA-20261201-00469",
+      "metadata": {
+        "applicant": "Astranis Projects USA LLC",
+        "call_sign": "S03250",
+        "file_number": "SAT-LOA-20261201-00469",
+        "filing_type": "LOA",
+        "record_id": "b806d0db9370531016e6881d48373cb2",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-15T14:55:46+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-LOA-20261201-00469 \u2014 Astranis Projects USA LLC \u2014 Launch and Operating Authority",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261201-00469"
+    },
+    {
+      "category": "Amendment",
+      "description": "Astranis Projects USA LLC; Call sign/Auth ID: S00784",
+      "first_seen_at": "2026-12-16T08:41:35.464598+00:00",
+      "guid": "SAT-AMD-20261202-00473",
+      "metadata": {
+        "applicant": "Astranis Projects USA LLC",
+        "call_sign": "S00784",
+        "file_number": "SAT-AMD-20261202-00473",
+        "filing_type": "AMD",
+        "record_id": "c0a4ede7cff0171099ddf9f42f851c00",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-15T14:52:18+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-AMD-20261202-00473 \u2014 Astranis Projects USA LLC \u2014 Amendment",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-AMD-20261202-00473"
+    },
+    {
       "category": "Amendment",
       "description": "Telesat LEO U.S. Inc.; Call sign/Auth ID: S2976",
       "first_seen_at": "2026-12-15T14:03:34.469785+00:00",

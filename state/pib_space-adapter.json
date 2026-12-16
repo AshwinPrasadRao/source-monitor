@@ -1,82 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2320223": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2320225": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2320231": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320234": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320245": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320249": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2320278": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2320279": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2320280": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2320281": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2320282": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2320283": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2320285": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2320286": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2320300": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2320345": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2320356": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2320358": {
-        "classification": "other",
-        "department": "Ministry of Micro,Small & Medium Enterprises"
-      },
-      "PIB-2320364": {
-        "classification": "other",
-        "department": "Competition Commission of India"
-      },
       "PIB-2320365": {
         "classification": "other",
         "department": "Competition Commission of India"
@@ -7997,9 +7921,85 @@
         "classification": "other",
         "department": "Ministry of Defence"
       },
+      "PIB-2349977": {
+        "classification": "other",
+        "department": "Ministry of Jal Shakti"
+      },
+      "PIB-2349982": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
       "PIB-2349991": {
         "classification": "other",
         "department": "Ministry of Communications"
+      },
+      "PIB-2349996": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2350011": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2350012": {
+        "classification": "other",
+        "department": "Ministry of Tourism"
+      },
+      "PIB-2350013": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2350014": {
+        "classification": "other",
+        "department": "Ministry of Earth Sciences"
+      },
+      "PIB-2350023": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2350040": {
+        "classification": "other",
+        "department": "Ministry of Ports, Shipping and Waterways"
+      },
+      "PIB-2350134": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350136": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350146": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2350161": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2350162": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2350181": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2350182": {
+        "classification": "other",
+        "department": "Ministry of Jal Shakti"
+      },
+      "PIB-2350183": {
+        "classification": "other",
+        "department": "Ministry of Skill Development and Entrepreneurship"
+      },
+      "PIB-2350190": {
+        "classification": "other",
+        "department": "Ministry of Power"
+      },
+      "PIB-2350202": {
+        "classification": "other",
+        "department": "Ministry of Education"
       }
     }
   },
