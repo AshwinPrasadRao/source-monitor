@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2320761": {
-        "classification": "other",
-        "department": "Ministry of Statistics & Programme Implementation"
-      },
-      "PIB-2320783": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320798": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320802": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2320831": {
-        "classification": "space",
-        "department": "Department of Space"
-      },
-      "PIB-2320835": {
-        "classification": "other",
-        "department": "Ministry of Textiles"
-      },
-      "PIB-2320855": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320862": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2320866": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2320876": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2320883": {
-        "classification": "other",
-        "department": "Ministry of Electronics & IT"
-      },
-      "PIB-2320896": {
-        "classification": "other",
-        "department": "Ministry of Road Transport & Highways"
-      },
-      "PIB-2320905": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2320916": {
-        "classification": "other",
-        "department": "Department of Atomic Energy"
-      },
-      "PIB-2320934": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2320936": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320937": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320939": {
-        "classification": "other",
-        "department": "Ministry of Information & Broadcasting"
-      },
-      "PIB-2320940": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320944": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
       "PIB-2320946": {
         "classification": "other",
         "department": "Ministry of Cooperation"
@@ -8000,6 +7920,86 @@
       "PIB-2350753": {
         "classification": "other",
         "department": "Prime Minister's Office"
+      },
+      "PIB-2350771": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2350783": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2350784": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2350793": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2350840": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2350870": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2350872": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2350886": {
+        "classification": "other",
+        "department": "Ministry of Steel"
+      },
+      "PIB-2350894": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2350901": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2350914": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2350922": {
+        "classification": "other",
+        "department": "Ministry of Skill Development and Entrepreneurship"
+      },
+      "PIB-2350930": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2350932": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2350944": {
+        "classification": "space",
+        "department": "Department of Space"
+      },
+      "PIB-2350948": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2350951": {
+        "classification": "other",
+        "department": "Ministry of Road Transport & Highways"
+      },
+      "PIB-2350967": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2350972": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2351084": {
+        "classification": "other",
+        "department": "Ministry of Education"
       }
     }
   },

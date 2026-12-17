@@ -5,6 +5,20 @@
     {
       "category": "Department of Space",
       "description": null,
+      "first_seen_at": "2026-12-17T13:17:04.464550+00:00",
+      "guid": "PIB-2350944",
+      "metadata": {
+        "official_department": "Department of Space",
+        "release_id": "PIB-2350944"
+      },
+      "published_at": null,
+      "source_id": "pib_space",
+      "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350944"
+    },
+    {
+      "category": "Department of Space",
+      "description": null,
       "first_seen_at": "2026-11-24T22:31:13.861776+00:00",
       "guid": "PIB-2340845",
       "metadata": {
