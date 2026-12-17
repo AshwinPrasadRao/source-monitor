@@ -5,6 +5,17 @@
     {
       "category": "Announcement",
       "description": null,
+      "first_seen_at": "2026-12-17T05:59:19.889699+00:00",
+      "guid": "inspace-announcement-aa799965743e28d79bb7372284e16c5562f9109c613658a2166a48c44b7dd4fb",
+      "metadata": {},
+      "published_at": null,
+      "source_id": "inspace",
+      "title": "Empanelment of Space Sector/Sub-sector Technical Expert/Consultant in the Indian National Space Promotion and Authorisation Centre (IN-SPACe)",
+      "url": "https://www.inspace.gov.in/inspace?id=advertisement_of_technical_consultant"
+    },
+    {
+      "category": "Announcement",
+      "description": null,
       "first_seen_at": "2026-12-03T07:35:40.451261+00:00",
       "guid": "inspace-announcement-attachment-1f61b3171034d7109e7cc3e5e32416e9",
       "metadata": {},
@@ -278,6 +289,6 @@
       "url": "https://www.inspace.gov.in/inspace?id=veneto_space_meetings"
     }
   ],
-  "previous_visible_count": 25,
+  "previous_visible_count": 26,
   "schema_version": 1
 }
