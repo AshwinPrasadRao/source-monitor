@@ -1,78 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2320946": {
-        "classification": "other",
-        "department": "Ministry of Cooperation"
-      },
-      "PIB-2320951": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2320955": {
-        "classification": "other",
-        "department": "Ministry of Rural Development"
-      },
-      "PIB-2320963": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2320978": {
-        "classification": "other",
-        "department": "Ministry of Ports, Shipping and Waterways"
-      },
-      "PIB-2320979": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2320995": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2321002": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321011": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2321027": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321043": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2321051": {
-        "classification": "other",
-        "department": "Ministry of Women and Child Development"
-      },
-      "PIB-2321066": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321077": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321172": {
-        "classification": "other",
-        "department": "Ministry of Health and Family Welfare"
-      },
-      "PIB-2321175": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2321195": {
-        "classification": "other",
-        "department": "Ministry of Micro,Small & Medium Enterprises"
-      },
-      "PIB-2321201": {
-        "classification": "other",
-        "department": "Ministry of Health and Family Welfare"
-      },
       "PIB-2321209": {
         "classification": "other",
         "department": "Ministry of Commerce & Industry"
@@ -7997,9 +7925,81 @@
         "classification": "other",
         "department": "Ministry of Communications"
       },
+      "PIB-2351065": {
+        "classification": "other",
+        "department": "Ministry of Commerce & Industry"
+      },
+      "PIB-2351078": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2351082": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
       "PIB-2351084": {
         "classification": "other",
         "department": "Ministry of Education"
+      },
+      "PIB-2351087": {
+        "classification": "other",
+        "department": "Ministry of Ports, Shipping and Waterways"
+      },
+      "PIB-2351088": {
+        "classification": "other",
+        "department": "Ministry of Culture"
+      },
+      "PIB-2351092": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2351093": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2351105": {
+        "classification": "other",
+        "department": "Ministry of External Affairs"
+      },
+      "PIB-2351115": {
+        "classification": "other",
+        "department": "Ministry of Skill Development and Entrepreneurship"
+      },
+      "PIB-2351116": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2351117": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2351120": {
+        "classification": "other",
+        "department": "Ministry of Law and Justice"
+      },
+      "PIB-2351126": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2351129": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2351131": {
+        "classification": "other",
+        "department": "Ministry of Textiles"
+      },
+      "PIB-2351133": {
+        "classification": "other",
+        "department": "Ministry of Jal Shakti"
+      },
+      "PIB-2351139": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2351142": {
+        "classification": "other",
+        "department": "UPSC"
       }
     }
   },
