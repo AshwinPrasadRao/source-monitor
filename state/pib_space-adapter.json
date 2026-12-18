@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2321499": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2321508": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2321510": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321511": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321512": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321513": {
-        "classification": "other",
-        "department": "Ministry of Earth Sciences"
-      },
-      "PIB-2321516": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321517": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2321518": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2321522": {
-        "classification": "other",
-        "department": "Ministry of Health and Family Welfare"
-      },
-      "PIB-2321523": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321533": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321535": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321604": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2321606": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2321628": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321629": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321659": {
-        "classification": "other",
-        "department": "Ministry of Civil Aviation"
-      },
-      "PIB-2321660": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2321667": {
-        "classification": "other",
-        "department": "Ministry of Tribal Affairs"
-      },
       "PIB-2321671": {
         "classification": "other",
         "department": "Prime Minister's Office"
@@ -8000,6 +7920,86 @@
       "PIB-2351551": {
         "classification": "unclassified",
         "department": null
+      },
+      "PIB-2351576": {
+        "classification": "other",
+        "department": "Ministry of Culture"
+      },
+      "PIB-2351579": {
+        "classification": "other",
+        "department": "Ministry of Skill Development and Entrepreneurship"
+      },
+      "PIB-2351581": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2351584": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2351586": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2351588": {
+        "classification": "other",
+        "department": "Ministry of Minority Affairs"
+      },
+      "PIB-2351592": {
+        "classification": "other",
+        "department": "Ministry of Minority Affairs"
+      },
+      "PIB-2351593": {
+        "classification": "other",
+        "department": "Ministry of Information & Broadcasting"
+      },
+      "PIB-2351595": {
+        "classification": "other",
+        "department": "National Human Rights Commission"
+      },
+      "PIB-2351620": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2351622": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2351624": {
+        "classification": "other",
+        "department": "Ministry of Ports, Shipping and Waterways"
+      },
+      "PIB-2351626": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2351641": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2351650": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2351668": {
+        "classification": "other",
+        "department": "Lok Sabha Secretariat"
+      },
+      "PIB-2351682": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2351683": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2351684": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2351689": {
+        "classification": "other",
+        "department": "Ministry of Finance"
       }
     }
   },
