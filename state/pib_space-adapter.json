@@ -1,38 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2321892": {
-        "classification": "other",
-        "department": "PIB Backgrounder"
-      },
-      "PIB-2321915": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321918": {
-        "classification": "other",
-        "department": "Ministry of Education"
-      },
-      "PIB-2321920": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2321924": {
-        "classification": "other",
-        "department": "Ministry of Health and Family Welfare"
-      },
-      "PIB-2321926": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321939": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321985": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
       "PIB-2321986": {
         "classification": "other",
         "department": "Ministry of Earth Sciences"
@@ -8000,6 +7968,38 @@
       "PIB-2352110": {
         "classification": "other",
         "department": "AYUSH"
+      },
+      "PIB-2352116": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2352119": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2352120": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2352138": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2352149": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2352153": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2352157": {
+        "classification": "other",
+        "department": "Ministry of Food Processing Industries"
+      },
+      "PIB-2352158": {
+        "classification": "other",
+        "department": "Lok Sabha Secretariat"
       }
     }
   },
