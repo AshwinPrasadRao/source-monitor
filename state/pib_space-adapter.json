@@ -1,42 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2321818": {
-        "classification": "other",
-        "department": "Office of Principal Scientific Advisor to GoI"
-      },
-      "PIB-2321828": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2321855": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321856": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321857": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321859": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2321861": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2321864": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2321873": {
-        "classification": "other",
-        "department": "Ministry of Railways"
-      },
       "PIB-2321892": {
         "classification": "other",
         "department": "PIB Backgrounder"
@@ -8000,6 +7964,42 @@
       "PIB-2351999": {
         "classification": "other",
         "department": "Ministry of Tourism"
+      },
+      "PIB-2352018": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2352019": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2352020": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2352021": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2352043": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2352047": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2352088": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2352096": {
+        "classification": "other",
+        "department": "Ministry of Parliamentary Affairs"
+      },
+      "PIB-2352110": {
+        "classification": "other",
+        "department": "AYUSH"
       }
     }
   },
