@@ -1,82 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2321986": {
-        "classification": "other",
-        "department": "Ministry of Earth Sciences"
-      },
-      "PIB-2321988": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2321998": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2322003": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2322026": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2322028": {
-        "classification": "other",
-        "department": "Ministry of Development of North-East Region"
-      },
-      "PIB-2322388": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2322389": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2322414": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322415": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2322416": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2322423": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2322429": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322442": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322443": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2322445": {
-        "classification": "other",
-        "department": "Ministry of Railways"
-      },
-      "PIB-2322447": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2322448": {
-        "classification": "other",
-        "department": "Ministry of Mines"
-      },
-      "PIB-2322456": {
-        "classification": "other",
-        "department": "Ministry of Power"
-      },
       "PIB-2322458": {
         "classification": "other",
         "department": "Ministry of Rural Development"
@@ -8000,6 +7924,82 @@
       "PIB-2352158": {
         "classification": "other",
         "department": "Lok Sabha Secretariat"
+      },
+      "PIB-2352525": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2352536": {
+        "classification": "other",
+        "department": "Ministry of Ports, Shipping and Waterways"
+      },
+      "PIB-2352549": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2352556": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2352557": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2352566": {
+        "classification": "other",
+        "department": "Ministry of Tourism"
+      },
+      "PIB-2352568": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2352576": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2352579": {
+        "classification": "other",
+        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      "PIB-2352592": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2352605": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2352637": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2352642": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2352652": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2352664": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2352667": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2352669": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2352675": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2352692": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
       }
     }
   },

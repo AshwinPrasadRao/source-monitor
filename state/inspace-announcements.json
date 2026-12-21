@@ -5,6 +5,17 @@
     {
       "category": "Announcement",
       "description": null,
+      "first_seen_at": "2026-12-21T15:36:21.269369+00:00",
+      "guid": "inspace-announcement-29ac4bf7464d1af616267516097c6a738bcbef67ef97c91b4385bd09c7ec51e8",
+      "metadata": {},
+      "published_at": null,
+      "source_id": "inspace",
+      "title": "Expression of interest for Bharat Innovates 2027",
+      "url": "https://www.inspace.gov.in/inspace?id=eoi_for_bharat_innovates_2027"
+    },
+    {
+      "category": "Announcement",
+      "description": null,
       "first_seen_at": "2026-12-17T05:59:19.889699+00:00",
       "guid": "inspace-announcement-aa799965743e28d79bb7372284e16c5562f9109c613658a2166a48c44b7dd4fb",
       "metadata": {},
@@ -289,6 +300,6 @@
       "url": "https://www.inspace.gov.in/inspace?id=veneto_space_meetings"
     }
   ],
-  "previous_visible_count": 26,
+  "previous_visible_count": 27,
   "schema_version": 1
 }
