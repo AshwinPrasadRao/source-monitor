@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Launch and Operating Authority",
+      "description": "Space Sciences & Engineering LLC; Call sign/Auth ID: S03251",
+      "first_seen_at": "2026-12-22T00:45:24.375885+00:00",
+      "guid": "SAT-LOA-20261201-00471",
+      "metadata": {
+        "applicant": "Space Sciences & Engineering LLC",
+        "call_sign": "S03251",
+        "file_number": "SAT-LOA-20261201-00471",
+        "filing_type": "LOA",
+        "record_id": "53c994d7cff05710ab02f1842f851c74",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-21T17:15:35+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-LOA-20261201-00471 \u2014 Space Sciences & Engineering LLC \u2014 Launch and Operating Authority",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261201-00471"
+    },
+    {
       "category": "Assignment",
       "description": "Theia Holdings A, Inc.",
       "first_seen_at": "2026-12-16T21:11:36.148564+00:00",
