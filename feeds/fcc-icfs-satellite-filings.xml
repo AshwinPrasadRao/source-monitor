@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:15:30 +0000</lastBuildDate>
+    <item>
+      <title>SAT-MOD-20261221-00509 — Planet Labs PBC — Modification</title>
+      <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-MOD-20261221-00509</link>
+      <description>Planet Labs PBC; Call sign/Auth ID: S2912</description>
+      <guid isPermaLink="false">SAT-MOD-20261221-00509</guid>
+      <category>Modification</category>
+      <pubDate>Tue, 22 Dec 2026 21:45:54 +0000</pubDate>
+    </item>
     <item>
       <title>SAT-LOA-20261201-00471 — Space Sciences &amp; Engineering LLC — Launch and Operating Authority</title>
       <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-LOA-20261201-00471</link>

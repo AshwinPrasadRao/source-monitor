@@ -3,6 +3,25 @@
   "feed_id": "fcc-icfs-satellite-filings",
   "items": [
     {
+      "category": "Modification",
+      "description": "Planet Labs PBC; Call sign/Auth ID: S2912",
+      "first_seen_at": "2026-12-22T23:15:30.913038+00:00",
+      "guid": "SAT-MOD-20261221-00509",
+      "metadata": {
+        "applicant": "Planet Labs PBC",
+        "call_sign": "S2912",
+        "file_number": "SAT-MOD-20261221-00509",
+        "filing_type": "MOD",
+        "record_id": "8de553a593ddd3102948991d48373c3c",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-22T21:45:54+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-MOD-20261221-00509 \u2014 Planet Labs PBC \u2014 Modification",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-MOD-20261221-00509"
+    },
+    {
       "category": "Launch and Operating Authority",
       "description": "Space Sciences & Engineering LLC; Call sign/Auth ID: S03251",
       "first_seen_at": "2026-12-22T00:45:24.375885+00:00",

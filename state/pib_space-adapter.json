@@ -1,70 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2322851": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322855": {
-        "classification": "other",
-        "department": "Ministry of Law and Justice"
-      },
-      "PIB-2322887": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2322905": {
-        "classification": "other",
-        "department": "Ministry of Power"
-      },
-      "PIB-2322911": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2322919": {
-        "classification": "other",
-        "department": "Ministry of Heavy Industries"
-      },
-      "PIB-2322921": {
-        "classification": "other",
-        "department": "Ministry of Panchayati Raj"
-      },
-      "PIB-2322927": {
-        "classification": "other",
-        "department": "Ministry of Tribal Affairs"
-      },
-      "PIB-2322937": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2322938": {
-        "classification": "other",
-        "department": "Ministry of Women and Child Development"
-      },
-      "PIB-2322942": {
-        "classification": "other",
-        "department": "Ministry of Ports, Shipping and Waterways"
-      },
-      "PIB-2322945": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2322949": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322953": {
-        "classification": "other",
-        "department": "President's Secretariat"
-      },
-      "PIB-2322955": {
-        "classification": "other",
-        "department": "Ministry of Food Processing Industries"
-      },
-      "PIB-2322964": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
       "PIB-2322966": {
         "classification": "other",
         "department": "Ministry of Social Justice & Empowerment"
@@ -7997,9 +7933,73 @@
         "classification": "other",
         "department": "Ministry of Commerce & Industry"
       },
+      "PIB-2353297": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2353298": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2353299": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2353306": {
+        "classification": "other",
+        "department": "Competition Commission of India"
+      },
+      "PIB-2353308": {
+        "classification": "other",
+        "department": "Competition Commission of India"
+      },
+      "PIB-2353309": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2353332": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2353336": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2353345": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
       "PIB-2353365": {
         "classification": "other",
         "department": "Ministry of Chemicals and Fertilizers"
+      },
+      "PIB-2353371": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2353414": {
+        "classification": "other",
+        "department": "Ministry of Culture"
+      },
+      "PIB-2353415": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2353423": {
+        "classification": "other",
+        "department": "Ministry of Steel"
+      },
+      "PIB-2353426": {
+        "classification": "other",
+        "department": "Ministry of Steel"
+      },
+      "PIB-2353429": {
+        "classification": "other",
+        "department": "Ministry of Steel"
+      },
+      "PIB-2353451": {
+        "classification": "other",
+        "department": "President's Secretariat"
       }
     }
   },
