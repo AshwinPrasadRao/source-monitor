@@ -1,74 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2322458": {
-        "classification": "other",
-        "department": "Ministry of Rural Development"
-      },
-      "PIB-2322460": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2322461": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2322491": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2322494": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2322497": {
-        "classification": "other",
-        "department": "Ministry of Micro,Small & Medium Enterprises"
-      },
-      "PIB-2322501": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2322510": {
-        "classification": "other",
-        "department": "Ministry of Development of North-East Region"
-      },
-      "PIB-2322561": {
-        "classification": "other",
-        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
-      },
-      "PIB-2322562": {
-        "classification": "other",
-        "department": "Ministry of Earth Sciences"
-      },
-      "PIB-2322563": {
-        "classification": "other",
-        "department": "Ministry of Rural Development"
-      },
-      "PIB-2322801": {
-        "classification": "other",
-        "department": "Ministry of Road Transport & Highways"
-      },
-      "PIB-2322808": {
-        "classification": "other",
-        "department": "Ministry of Heavy Industries"
-      },
-      "PIB-2322814": {
-        "classification": "other",
-        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
-      },
-      "PIB-2322820": {
-        "classification": "other",
-        "department": "PIB Backgrounder"
-      },
-      "PIB-2322825": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2322849": {
-        "classification": "other",
-        "department": "Ministry of Skill Development and Entrepreneurship"
-      },
       "PIB-2322851": {
         "classification": "other",
         "department": "Ministry of Social Justice & Empowerment"
@@ -8000,6 +7932,74 @@
       "PIB-2352692": {
         "classification": "other",
         "department": "Ministry of Science & Technology"
+      },
+      "PIB-2353138": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2353148": {
+        "classification": "other",
+        "department": "Ministry of Law and Justice"
+      },
+      "PIB-2353156": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2353167": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353174": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353181": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353189": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353196": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353202": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353208": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353215": {
+        "classification": "other",
+        "department": "Ministry of Cooperation"
+      },
+      "PIB-2353221": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2353230": {
+        "classification": "other",
+        "department": "Rajya Sabha Secretariat"
+      },
+      "PIB-2353269": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2353272": {
+        "classification": "other",
+        "department": "Ministry of Commerce & Industry"
+      },
+      "PIB-2353275": {
+        "classification": "other",
+        "department": "Ministry of Commerce & Industry"
+      },
+      "PIB-2353365": {
+        "classification": "other",
+        "department": "Ministry of Chemicals and Fertilizers"
       }
     }
   },
