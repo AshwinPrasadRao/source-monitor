@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2323461": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2323466": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2323467": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2323468": {
-        "classification": "other",
-        "department": "Cabinet"
-      },
-      "PIB-2323482": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2323495": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2323502": {
-        "classification": "other",
-        "department": "Ministry of Statistics & Programme Implementation"
-      },
-      "PIB-2323531": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2323532": {
-        "classification": "other",
-        "department": "Ministry of Coal"
-      },
-      "PIB-2323543": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2323545": {
-        "classification": "other",
-        "department": "Ministry of Power"
-      },
-      "PIB-2323546": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2323554": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2323562": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2323564": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2323568": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2323570": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2323572": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2323573": {
-        "classification": "other",
-        "department": "Ministry of Law and Justice"
-      },
-      "PIB-2323586": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
       "PIB-2323706": {
         "classification": "other",
         "department": "PIB Backgrounder"
@@ -7998,6 +7918,86 @@
         "department": "Ministry of Electronics & IT"
       },
       "PIB-2354311": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2354771": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2354772": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2354774": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2354775": {
+        "classification": "other",
+        "department": "Ministry of Steel"
+      },
+      "PIB-2354776": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2354781": {
+        "classification": "other",
+        "department": "Ministry of Tribal Affairs"
+      },
+      "PIB-2354783": {
+        "classification": "other",
+        "department": "UPSC"
+      },
+      "PIB-2354786": {
+        "classification": "other",
+        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      "PIB-2354788": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354792": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354794": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354797": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354798": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354801": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2354802": {
+        "classification": "other",
+        "department": "Ministry of Road Transport & Highways"
+      },
+      "PIB-2354804": {
+        "classification": "other",
+        "department": "Ministry of Road Transport & Highways"
+      },
+      "PIB-2354818": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2354870": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2354873": {
+        "classification": "other",
+        "department": "Ministry of Ports, Shipping and Waterways"
+      },
+      "PIB-2354876": {
         "classification": "other",
         "department": "Ministry of Electronics & IT"
       }
