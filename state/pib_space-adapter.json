@@ -1,78 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2323706": {
-        "classification": "other",
-        "department": "PIB Backgrounder"
-      },
-      "PIB-2323710": {
-        "classification": "other",
-        "department": "President's Secretariat"
-      },
-      "PIB-2323711": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2323712": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2323733": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2323745": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2323748": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2323754": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2323759": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2323761": {
-        "classification": "other",
-        "department": "Vice President's Secretariat"
-      },
-      "PIB-2323772": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2323783": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2323785": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2323786": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2323789": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2323795": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2323796": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2323797": {
-        "classification": "other",
-        "department": "Ministry of Information & Broadcasting"
-      },
       "PIB-2323822": {
         "classification": "other",
         "department": "Ministry of Ports, Shipping and Waterways"
@@ -8000,6 +7928,78 @@
       "PIB-2354876": {
         "classification": "other",
         "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2354889": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2354892": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2354897": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2354902": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2354903": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2354906": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2354907": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2354908": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2354912": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2354919": {
+        "classification": "other",
+        "department": "Ministry of Panchayati Raj"
+      },
+      "PIB-2354923": {
+        "classification": "other",
+        "department": "Ministry of Petroleum & Natural Gas"
+      },
+      "PIB-2354937": {
+        "classification": "other",
+        "department": "Ministry of Culture"
+      },
+      "PIB-2354942": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2354957": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2354960": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2354961": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2354969": {
+        "classification": "other",
+        "department": "National Human Rights Commission"
+      },
+      "PIB-2354982": {
+        "classification": "other",
+        "department": "Ministry of Petroleum & Natural Gas"
       }
     }
   },
