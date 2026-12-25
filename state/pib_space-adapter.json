@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2323822": {
-        "classification": "other",
-        "department": "Ministry of Ports, Shipping and Waterways"
-      },
-      "PIB-2323867": {
-        "classification": "other",
-        "department": "Ministry of Information & Broadcasting"
-      },
-      "PIB-2323959": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2323996": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2323997": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2324008": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2324013": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2324032": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2324037": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324039": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324042": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324043": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324046": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2324061": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324066": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2324069": {
-        "classification": "other",
-        "department": "President's Secretariat"
-      },
-      "PIB-2324078": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324098": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324100": {
-        "classification": "other",
-        "department": "Ministry of Road Transport & Highways"
-      },
-      "PIB-2324120": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
       "PIB-2324135": {
         "classification": "other",
         "department": "Ministry of Rural Development"
@@ -8000,6 +7920,86 @@
       "PIB-2354982": {
         "classification": "other",
         "department": "Ministry of Petroleum & Natural Gas"
+      },
+      "PIB-2355138": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355140": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355141": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2355155": {
+        "classification": "other",
+        "department": "Ministry of Housing & Urban Affairs"
+      },
+      "PIB-2355157": {
+        "classification": "other",
+        "department": "AYUSH"
+      },
+      "PIB-2355165": {
+        "classification": "other",
+        "department": "Ministry of New and Renewable Energy"
+      },
+      "PIB-2355187": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355190": {
+        "classification": "other",
+        "department": "Ministry of Women and Child Development"
+      },
+      "PIB-2355199": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2355212": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355213": {
+        "classification": "other",
+        "department": "Ministry of Commerce & Industry"
+      },
+      "PIB-2355241": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355258": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2355275": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2355288": {
+        "classification": "other",
+        "department": "Lok Sabha Secretariat"
+      },
+      "PIB-2355299": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2355304": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355307": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2355311": {
+        "classification": "other",
+        "department": "Ministry of Personnel, Public Grievances & Pensions"
+      },
+      "PIB-2355328": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
       }
     }
   },
