@@ -1,14 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324135": {
-        "classification": "other",
-        "department": "Ministry of Rural Development"
-      },
-      "PIB-2324164": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
       "PIB-2324222": {
         "classification": "other",
         "department": "Ministry of Textiles"
@@ -8000,6 +7992,14 @@
       "PIB-2355328": {
         "classification": "other",
         "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355349": {
+        "classification": "other",
+        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      "PIB-2355405": {
+        "classification": "other",
+        "department": "Ministry of Development of North-East Region"
       }
     }
   },
