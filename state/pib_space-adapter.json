@@ -1,34 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324322": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2324330": {
-        "classification": "other",
-        "department": "Ministry of Skill Development and Entrepreneurship"
-      },
-      "PIB-2324331": {
-        "classification": "other",
-        "department": "Ministry of Coal"
-      },
-      "PIB-2324335": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2324369": {
-        "classification": "other",
-        "department": "Department of Atomic Energy"
-      },
-      "PIB-2324436": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
-      "PIB-2324440": {
-        "classification": "other",
-        "department": "National Human Rights Commission"
-      },
       "PIB-2324455": {
         "classification": "other",
         "department": "Ministry of Coal"
@@ -8000,6 +7972,34 @@
       "PIB-2355502": {
         "classification": "other",
         "department": "Ministry of Defence"
+      },
+      "PIB-2355519": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2355527": {
+        "classification": "other",
+        "department": "Ministry of Panchayati Raj"
+      },
+      "PIB-2355530": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2355531": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355537": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2355573": {
+        "classification": "other",
+        "department": "Ministry of Women and Child Development"
+      },
+      "PIB-2355585": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
       }
     }
   },
