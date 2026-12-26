@@ -1,66 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324222": {
-        "classification": "other",
-        "department": "Ministry of Textiles"
-      },
-      "PIB-2324228": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2324232": {
-        "classification": "other",
-        "department": "PIB Backgrounder"
-      },
-      "PIB-2324240": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2324254": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2324270": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2324281": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2324289": {
-        "classification": "other",
-        "department": "Ministry of Electronics & IT"
-      },
-      "PIB-2324293": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2324301": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324307": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2324315": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324316": {
-        "classification": "other",
-        "department": "Ministry of Micro,Small & Medium Enterprises"
-      },
-      "PIB-2324319": {
-        "classification": "other",
-        "department": "Vice President's Secretariat"
-      },
-      "PIB-2324321": {
-        "classification": "other",
-        "department": "Ministry of Coal"
-      },
       "PIB-2324322": {
         "classification": "other",
         "department": "Ministry of Social Justice & Empowerment"
@@ -8000,6 +7940,66 @@
       "PIB-2355405": {
         "classification": "other",
         "department": "Ministry of Development of North-East Region"
+      },
+      "PIB-2355425": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2355426": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355438": {
+        "classification": "other",
+        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      "PIB-2355440": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2355441": {
+        "classification": "other",
+        "department": "Ministry of Petroleum & Natural Gas"
+      },
+      "PIB-2355442": {
+        "classification": "other",
+        "department": "Ministry of Women and Child Development"
+      },
+      "PIB-2355463": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2355468": {
+        "classification": "other",
+        "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355472": {
+        "classification": "other",
+        "department": "Ministry of Women and Child Development"
+      },
+      "PIB-2355479": {
+        "classification": "other",
+        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
+      },
+      "PIB-2355482": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2355485": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2355497": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2355498": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2355502": {
+        "classification": "other",
+        "department": "Ministry of Defence"
       }
     }
   },
