@@ -1,58 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324455": {
-        "classification": "other",
-        "department": "Ministry of Coal"
-      },
-      "PIB-2324471": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2324472": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2324475": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2324478": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324485": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324489": {
-        "classification": "other",
-        "department": "Ministry of Culture"
-      },
-      "PIB-2324497": {
-        "classification": "other",
-        "department": "Vice President's Secretariat"
-      },
-      "PIB-2324508": {
-        "classification": "other",
-        "department": "Ministry of Railways"
-      },
-      "PIB-2324520": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2324548": {
-        "classification": "other",
-        "department": "Ministry of Petroleum & Natural Gas"
-      },
-      "PIB-2324549": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324555": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
       "PIB-2324557": {
         "classification": "other",
         "department": "Ministry of Environment, Forest and Climate Change"
@@ -8000,6 +7948,58 @@
       "PIB-2355585": {
         "classification": "other",
         "department": "Ministry of Home Affairs"
+      },
+      "PIB-2355607": {
+        "classification": "other",
+        "department": "PIB Backgrounder"
+      },
+      "PIB-2355611": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355616": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2355621": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355634": {
+        "classification": "other",
+        "department": "Ministry of Mines"
+      },
+      "PIB-2355636": {
+        "classification": "other",
+        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      "PIB-2355638": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2355643": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2355644": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2355646": {
+        "classification": "other",
+        "department": "Ministry of Electronics & IT"
+      },
+      "PIB-2355669": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2355702": {
+        "classification": "other",
+        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
+      },
+      "PIB-2355719": {
+        "classification": "other",
+        "department": "Ministry of Railways"
       }
     }
   },
