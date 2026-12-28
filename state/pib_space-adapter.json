@@ -1,10 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324601": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
       "PIB-2324612": {
         "classification": "other",
         "department": "Ministry of Finance"
@@ -7998,6 +7994,10 @@
         "department": "Ministry of Home Affairs"
       },
       "PIB-2355742": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2355777": {
         "classification": "other",
         "department": "Prime Minister's Office"
       }
