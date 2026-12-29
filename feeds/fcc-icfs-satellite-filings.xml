@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:18:58 +0000</lastBuildDate>
+    <item>
+      <title>SAT-LOA-20261228-00510 — Space Exploration Holdings, LLC — Launch and Operating Authority</title>
+      <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-LOA-20261228-00510</link>
+      <description>Space Exploration Holdings, LLC; Call sign/Auth ID: S03253</description>
+      <guid isPermaLink="false">SAT-LOA-20261228-00510</guid>
+      <category>Launch and Operating Authority</category>
+      <pubDate>Tue, 29 Dec 2026 03:35:21 +0000</pubDate>
+    </item>
     <item>
       <title>SAT-MOD-20261221-00509 — Planet Labs PBC — Modification</title>
       <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-MOD-20261221-00509</link>
