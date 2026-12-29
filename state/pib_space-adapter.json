@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324757": {
-        "classification": "other",
-        "department": "Ministry of Environment, Forest and Climate Change"
-      },
-      "PIB-2324759": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324800": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324801": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2324808": {
-        "classification": "other",
-        "department": "AYUSH"
-      },
-      "PIB-2324810": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324826": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2324835": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324842": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324850": {
-        "classification": "other",
-        "department": "Ministry of Electronics & IT"
-      },
-      "PIB-2324852": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324872": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2324875": {
-        "classification": "other",
-        "department": "PIB Backgrounder"
-      },
-      "PIB-2324891": {
-        "classification": "other",
-        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
-      },
-      "PIB-2324914": {
-        "classification": "other",
-        "department": "Ministry of Housing & Urban Affairs"
-      },
-      "PIB-2324916": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2324922": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324927": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
-      "PIB-2324937": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2324940": {
-        "classification": "other",
-        "department": "Ministry of Communications"
-      },
       "PIB-2324958": {
         "classification": "other",
         "department": "Ministry of Education"
@@ -8000,6 +7920,86 @@
       "PIB-2356289": {
         "classification": "other",
         "department": "President's Secretariat"
+      },
+      "PIB-2356637": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2356638": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2356641": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2356646": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2356650": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2356654": {
+        "classification": "other",
+        "department": "Ministry of Rural Development"
+      },
+      "PIB-2356667": {
+        "classification": "other",
+        "department": "Ministry of Youth Affairs and Sports"
+      },
+      "PIB-2356671": {
+        "classification": "other",
+        "department": "Ministry of Science & Technology"
+      },
+      "PIB-2356678": {
+        "classification": "other",
+        "department": "Ministry of Food Processing Industries"
+      },
+      "PIB-2356689": {
+        "classification": "other",
+        "department": "Election Commission"
+      },
+      "PIB-2356692": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2356694": {
+        "classification": "other",
+        "department": "Lok Sabha Secretariat"
+      },
+      "PIB-2356699": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2356704": {
+        "classification": "other",
+        "department": "National Human Rights Commission"
+      },
+      "PIB-2356705": {
+        "classification": "other",
+        "department": "Ministry of Housing & Urban Affairs"
+      },
+      "PIB-2356715": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2356717": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2356735": {
+        "classification": "other",
+        "department": "Ministry of Mines"
+      },
+      "PIB-2356753": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2356769": {
+        "classification": "other",
+        "department": "Ministry of Defence"
       }
     }
   },
