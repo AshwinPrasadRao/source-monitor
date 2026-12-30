@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:18:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:41:15 +0000</lastBuildDate>
     <item>
       <title>SAT-LOA-20261228-00510 — Space Exploration Holdings, LLC — Launch and Operating Authority</title>
       <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-LOA-20261228-00510</link>
@@ -64,6 +64,14 @@
       <guid isPermaLink="false">SAT-AMD-20261202-00473</guid>
       <category>Amendment</category>
       <pubDate>Tue, 15 Dec 2026 14:52:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>SAT-APL-20261208-00486 — Telesat LEO U.S. Inc. — Amendment to PDR/PPL</title>
+      <link>https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&amp;number=SAT-APL-20261208-00486</link>
+      <description>Telesat LEO U.S. Inc.; Call sign/Auth ID: S2976</description>
+      <guid isPermaLink="false">SAT-APL-20261208-00486</guid>
+      <category>Amendment to PDR/PPL</category>
+      <pubDate>Mon, 14 Dec 2026 21:20:00 +0000</pubDate>
     </item>
     <item>
       <title>SAT-AMD-20261208-00486 — Telesat LEO U.S. Inc. — Amendment</title>

@@ -1,86 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2324958": {
-        "classification": "other",
-        "department": "Ministry of Education"
-      },
-      "PIB-2324965": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2324968": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2325041": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325058": {
-        "classification": "other",
-        "department": "Ministry of Fisheries, Animal Husbandry & Dairying"
-      },
-      "PIB-2325103": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2325125": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2325126": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2325127": {
-        "classification": "other",
-        "department": "Ministry of Mines"
-      },
-      "PIB-2325128": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2325129": {
-        "classification": "other",
-        "department": "Ministry of Agriculture & Farmers Welfare"
-      },
-      "PIB-2325130": {
-        "classification": "other",
-        "department": "Ministry of Youth Affairs and Sports"
-      },
-      "PIB-2325131": {
-        "classification": "other",
-        "department": "Ministry of Road Transport & Highways"
-      },
-      "PIB-2325142": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2325144": {
-        "classification": "other",
-        "department": "Ministry of Personnel, Public Grievances & Pensions"
-      },
-      "PIB-2325155": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2325156": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2325173": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2325178": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2325190": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
       "PIB-2325193": {
         "classification": "other",
         "department": "Ministry of Education"
@@ -7998,6 +7918,86 @@
         "department": "Ministry of Defence"
       },
       "PIB-2356769": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2357277": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2357282": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357283": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357286": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357289": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357290": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357293": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357298": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357300": {
+        "classification": "other",
+        "department": "Ministry of Education"
+      },
+      "PIB-2357310": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2357329": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2357334": {
+        "classification": "other",
+        "department": "Ministry of Finance"
+      },
+      "PIB-2357346": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2357356": {
+        "classification": "other",
+        "department": "Ministry of Panchayati Raj"
+      },
+      "PIB-2357371": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2357372": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2357377": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2357378": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2357412": {
+        "classification": "other",
+        "department": "Ministry of Defence"
+      },
+      "PIB-2357415": {
         "classification": "other",
         "department": "Ministry of Defence"
       }

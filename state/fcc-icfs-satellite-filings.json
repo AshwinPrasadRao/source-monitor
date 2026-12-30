@@ -136,6 +136,25 @@
       "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-AMD-20261202-00473"
     },
     {
+      "category": "Amendment to PDR/PPL",
+      "description": "Telesat LEO U.S. Inc.; Call sign/Auth ID: S2976",
+      "first_seen_at": "2026-12-30T19:41:15.361434+00:00",
+      "guid": "SAT-APL-20261208-00486",
+      "metadata": {
+        "applicant": "Telesat LEO U.S. Inc.",
+        "call_sign": "S2976",
+        "file_number": "SAT-APL-20261208-00486",
+        "filing_type": "APL",
+        "record_id": "cf857fd5cfc11310c070f3542f851c68",
+        "subsystem": "SAT",
+        "target_table": "x_fmc_ibfs_form_312"
+      },
+      "published_at": "2026-12-14T21:20:00+00:00",
+      "source_id": "fcc_icfs",
+      "title": "SAT-APL-20261208-00486 \u2014 Telesat LEO U.S. Inc. \u2014 Amendment to PDR/PPL",
+      "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-APL-20261208-00486"
+    },
+    {
       "category": "Amendment",
       "description": "Telesat LEO U.S. Inc.; Call sign/Auth ID: S2976",
       "first_seen_at": "2026-12-15T14:03:34.469785+00:00",
