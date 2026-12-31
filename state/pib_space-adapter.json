@@ -1,22 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2325193": {
-        "classification": "other",
-        "department": "Ministry of Education"
-      },
-      "PIB-2325194": {
-        "classification": "other",
-        "department": "Ministry of Women and Child Development"
-      },
-      "PIB-2325195": {
-        "classification": "other",
-        "department": "Ministry of Home Affairs"
-      },
-      "PIB-2325210": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
       "PIB-2325226": {
         "classification": "other",
         "department": "Ministry of Consumer Affairs, Food & Public Distribution"
@@ -8000,6 +7984,22 @@
       "PIB-2357415": {
         "classification": "other",
         "department": "Ministry of Defence"
+      },
+      "PIB-2357494": {
+        "classification": "other",
+        "department": "Competition Commission of India"
+      },
+      "PIB-2357496": {
+        "classification": "other",
+        "department": "Competition Commission of India"
+      },
+      "PIB-2357497": {
+        "classification": "other",
+        "department": "Competition Commission of India"
+      },
+      "PIB-2357535": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
       }
     }
   },
