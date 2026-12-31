@@ -1,82 +1,6 @@
 {
   "data": {
     "classification_cache": {
-      "PIB-2325226": {
-        "classification": "other",
-        "department": "Ministry of Consumer Affairs, Food & Public Distribution"
-      },
-      "PIB-2325228": {
-        "classification": "other",
-        "department": "President's Secretariat"
-      },
-      "PIB-2325230": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2325235": {
-        "classification": "other",
-        "department": "Ministry of Commerce & Industry"
-      },
-      "PIB-2325239": {
-        "classification": "other",
-        "department": "Ministry of Science & Technology"
-      },
-      "PIB-2325246": {
-        "classification": "other",
-        "department": "Ministry of Defence"
-      },
-      "PIB-2325257": {
-        "classification": "other",
-        "department": "Ministry of Power"
-      },
-      "PIB-2325268": {
-        "classification": "other",
-        "department": "Ministry of Social Justice & Empowerment"
-      },
-      "PIB-2325279": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2325281": {
-        "classification": "other",
-        "department": "Ministry of Finance"
-      },
-      "PIB-2325288": {
-        "classification": "other",
-        "department": "UPSC"
-      },
-      "PIB-2325314": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325315": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325316": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325317": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325318": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325319": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325320": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
-      "PIB-2325351": {
-        "classification": "other",
-        "department": "Prime Minister's Office"
-      },
       "PIB-2325352": {
         "classification": "other",
         "department": "Prime Minister's Office"
@@ -8000,6 +7924,82 @@
       "PIB-2357535": {
         "classification": "other",
         "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2357771": {
+        "classification": "other",
+        "department": "National Human Rights Commission"
+      },
+      "PIB-2357775": {
+        "classification": "other",
+        "department": "Ministry of Labour & Employment"
+      },
+      "PIB-2357790": {
+        "classification": "other",
+        "department": "Ministry of Communications"
+      },
+      "PIB-2357799": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2357801": {
+        "classification": "other",
+        "department": "Ministry of Health and Family Welfare"
+      },
+      "PIB-2357809": {
+        "classification": "other",
+        "department": "President's Secretariat"
+      },
+      "PIB-2357816": {
+        "classification": "other",
+        "department": "Ministry of Information & Broadcasting"
+      },
+      "PIB-2357822": {
+        "classification": "other",
+        "department": "Ministry of Information & Broadcasting"
+      },
+      "PIB-2357841": {
+        "classification": "other",
+        "department": "Ministry of Social Justice & Empowerment"
+      },
+      "PIB-2357851": {
+        "classification": "other",
+        "department": "Prime Minister's Office"
+      },
+      "PIB-2357852": {
+        "classification": "other",
+        "department": "Vice President's Secretariat"
+      },
+      "PIB-2357856": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2357858": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2357859": {
+        "classification": "other",
+        "department": "Ministry of Environment, Forest and Climate Change"
+      },
+      "PIB-2357860": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2357861": {
+        "classification": "other",
+        "department": "Ministry of Railways"
+      },
+      "PIB-2357868": {
+        "classification": "other",
+        "department": "Ministry of Micro,Small & Medium Enterprises"
+      },
+      "PIB-2357872": {
+        "classification": "other",
+        "department": "Ministry of Agriculture & Farmers Welfare"
+      },
+      "PIB-2357929": {
+        "classification": "other",
+        "department": "Ministry of Skill Development and Entrepreneurship"
       }
     }
   },
