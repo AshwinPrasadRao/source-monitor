@@ -5,6 +5,17 @@
     {
       "category": "Press Release",
       "description": null,
+      "first_seen_at": "2027-01-02T06:36:33.800311+00:00",
+      "guid": "https://www.isro.gov.in/International_Space_Cooperation_in_2025_2026.html",
+      "metadata": {},
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "source_id": "isro",
+      "title": "International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance",
+      "url": "https://www.isro.gov.in/International_Space_Cooperation_in_2025_2026.html"
+    },
+    {
+      "category": "Press Release",
+      "description": null,
       "first_seen_at": "2026-12-31T19:56:31.633676+00:00",
       "guid": "https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
       "metadata": {},
@@ -311,6 +322,6 @@
       "url": "https://www.isro.gov.in/Atmospheric_Re_entry_of_LVM3_M5_Upper_Stage.html"
     }
   ],
-  "previous_visible_count": 140,
+  "previous_visible_count": 141,
   "schema_version": 1
 }
